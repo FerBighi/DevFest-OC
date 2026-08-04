@@ -1,0 +1,59 @@
+/* ============================================================
+   reset.css — fornecido pronto.
+   Não faz parte do exercício: remove só as inconsistências
+   padrão do navegador para vocês começarem em terreno neutro.
+   ============================================================ */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+p,
+ul,
+figure {
+    margin: 0;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #14201e;
+    line-height: 1.5;
+}
+
+.placeholder-img {
+    background: repeating-linear-gradient(45deg,
+            #e0e2dc,
+            #e0e2dc 10px,
+            #eceeea 10px,
+            #eceeea 20px);
+    color: #5a6b68;
+    font-family: Consolas, monospace;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.5rem;
+}
